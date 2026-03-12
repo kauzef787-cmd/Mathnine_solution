@@ -1,0 +1,149 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --border: #e2e8f0;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.header-content h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.header-content h2 {
+    font-size: 1.5rem;
+    opacity: 0.95;
+}
+
+.header-content p {
+    margin-top: 0.6rem;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: calc(100vh - 220px);
+}
+
+.sidebar {
+    width: 320px;
+    background: var(--card);
+    border-right: 1px solid var(--border);
+    padding: 1.5rem;
+    overflow-y: auto;
+    box-shadow: var(--shadow);
+}
+
+.sidebar h3 {
+    color: var(--primary);
+    margin-bottom: 1.2rem;
+    font-size: 1.4rem;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 0.5rem 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 0.8rem 1rem;
+    color: #334155;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: var(--primary);
+    color: white;
+    transform: translateX(4px);
+}
+
+.content {
+    flex: 1;
+    padding: 2.5rem;
+    background: var(--bg);
+}
+
+#solution-area {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    min-height: 500px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 4rem 1rem;
+    color: #64748b;
+}
+
+.solution-step {
+    margin: 1.4rem 0;
+    padding: 1rem 1.2rem;
+    background: #f1f5f9;
+    border-left: 5px solid var(--primary);
+    border-radius: 6px;
+}
+
+h2,
+h3,
+h4 {
+    color: var(--primary-dark);
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #0f172a;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-top: 2rem;
+}
+
+footer strong {
+    color: #60a5fa;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    } }
